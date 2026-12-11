@@ -2,7 +2,8 @@
 
 import { cn } from "@/lib/utils";
 import { CheckIcon, ChevronDownIcon, ChevronUpIcon } from "lucide-react";
-import React, { type FC, useEffect, useRef, useState } from "react";
+import type React from "react";
+import { type FC, useEffect, useRef, useState } from "react";
 
 import { Button } from "./button";
 import { Calendar } from "./calendar";

@@ -3,7 +3,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import * as React from "react";
+import type * as React from "react";
 
 export type DropdownCellProps<T> = {
   isOpen: boolean;

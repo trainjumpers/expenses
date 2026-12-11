@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight, MoreHorizontal } from "lucide-react";
-import React from "react";
+import type React from "react";
 
 interface TablePaginationProps {
   currentPage: number;
