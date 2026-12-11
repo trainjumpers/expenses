@@ -298,8 +298,8 @@ describe("ImportStatementModal", () => {
     const metadata = /name="metadata"\r\n\r\n(.*)\r\n/.exec(uploadBody);
     expect(metadata).not.toBeNull();
     expect(JSON.parse(metadata![1])).toEqual({
-      skipRows: 2,
-      columnMapping: {
+      skip_rows: 2,
+      column_mapping: {
         txn_date: "Date",
         name: "Narration",
         amount: "Amount",

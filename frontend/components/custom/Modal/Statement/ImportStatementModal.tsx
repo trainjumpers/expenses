@@ -471,8 +471,8 @@ export function ImportStatementModal({
     }
 
     const metadata = {
-      skipRows: skipRows,
-      columnMapping: mappings,
+      skip_rows: skipRows,
+      column_mapping: mappings,
     };
 
     setUploadProgress({
