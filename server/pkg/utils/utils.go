@@ -92,6 +92,8 @@ func ParseDate(dateStr string) (time.Time, error) {
 		"2006-01-02", "2006/01/02",
 		// SBI formats
 		"2 Jan 2006", "02 Jan 2006", "2 January 2006", "02 January 2006",
+		// Slice formats (DD Mon 'YY)
+		"02 Jan '06", "2 Jan '06",
 		// HDFC and ICICI formats (DD/MM/YYYY and DD/MM/YY) - prioritize these
 		"02/01/2006", "2/1/2006", "02/01/06", "2/1/06",
 		// US formats (MM/DD/YYYY) - these come after DD/MM to avoid ambiguity
