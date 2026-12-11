@@ -1,6 +1,6 @@
 import type { TransactionFiltersState } from "@/app/transaction/page";
 import type { Account } from "@/lib/models/account";
-import React from "react";
+import type React from "react";
 
 interface AccountFilterProps {
   filters: TransactionFiltersState;

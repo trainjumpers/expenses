@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Spinner } from "@/components/ui/spinner";
-import React from "react";
+import type React from "react";
 
 interface LoadingButtonProps extends React.ComponentProps<typeof Button> {
   loading?: boolean;

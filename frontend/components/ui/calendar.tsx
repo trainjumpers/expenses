@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import * as React from "react";
 import {
+  type DateRange,
   type DayButton,
   DayPicker,
   getDefaultClassNames,
@@ -28,8 +29,21 @@ function Calendar({
 }) {
   const defaultClassNames = getDefaultClassNames();
 
+  // react-day-picker >= 10.0.2 opens on the current month; open on the
+  // selected date's month instead unless the caller set defaultMonth.
+  const selected = (
+    props as { selected?: Date | Date[] | DateRange | undefined }
+  ).selected;
+  const derivedDefaultMonth =
+    selected instanceof Date
+      ? selected
+      : Array.isArray(selected)
+        ? selected[0]
+        : selected?.from;
+
   return (
     <DayPicker
+      defaultMonth={derivedDefaultMonth}
       showOutsideDays={showOutsideDays}
       className={cn(
         "bg-background group/calendar p-3 [--cell-size:--spacing(8)] [[data-slot=card-content]_&]:bg-transparent [[data-slot=popover-content]_&]:bg-transparent",
