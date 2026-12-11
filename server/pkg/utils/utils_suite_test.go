@@ -246,6 +246,25 @@ var _ = Describe("Utils", func() {
 			})
 		})
 
+		Context("with Slice date formats", func() {
+			It("should parse DD Mon 'YY formats correctly", func() {
+				testCases := []struct {
+					input    string
+					expected time.Time
+				}{
+					{"01 Sep '26", time.Date(2026, 9, 1, 0, 0, 0, 0, time.UTC)},
+					{"1 Sep '26", time.Date(2026, 9, 1, 0, 0, 0, 0, time.UTC)},
+					{"10 Dec '26", time.Date(2026, 12, 10, 0, 0, 0, 0, time.UTC)},
+				}
+
+				for _, tc := range testCases {
+					result, err := ParseDate(tc.input)
+					Expect(err).NotTo(HaveOccurred(), "Failed to parse: %s", tc.input)
+					Expect(result).To(Equal(tc.expected), "Mismatch for input: %s", tc.input)
+				}
+			})
+		})
+
 		Context("with HDFC date formats", func() {
 			It("should parse HDFC dd/mm/yy and dd/mm/yyyy formats", func() {
 				testCases := []struct {
