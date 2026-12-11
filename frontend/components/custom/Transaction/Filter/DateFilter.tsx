@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/popover";
 import { format } from "date-fns";
 import { Calendar } from "lucide-react";
-import React from "react";
+import type React from "react";
 
 interface DateFilterProps {
   filters: TransactionFiltersState;

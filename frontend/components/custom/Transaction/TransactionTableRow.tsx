@@ -4,7 +4,7 @@ import { Icon } from "@/components/ui/icon-picker";
 import type { Account, Currency } from "@/lib/models/account";
 import type { Category } from "@/lib/models/category";
 import type { Transaction } from "@/lib/models/transaction";
-import React from "react";
+import type React from "react";
 
 import DropdownCell from "./DropdownCell";
 

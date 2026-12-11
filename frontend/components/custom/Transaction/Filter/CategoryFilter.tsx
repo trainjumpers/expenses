@@ -1,6 +1,6 @@
 import type { TransactionFiltersState } from "@/app/transaction/page";
 import type { Category } from "@/lib/models/category";
-import React from "react";
+import type React from "react";
 
 interface CategoryFilterProps {
   filters: TransactionFiltersState;
